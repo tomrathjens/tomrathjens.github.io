@@ -1,0 +1,13 @@
+# ── Claude Code / local tooling ──
+.claude/
+source/
+
+# ── Unused raw assets (not referenced by the site) ──
+Portfolio_pictures/
+
+# ── OS / editor junk ──
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
