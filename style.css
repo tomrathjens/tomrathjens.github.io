@@ -1419,6 +1419,21 @@ a.contact-card:hover {
   box-shadow: 0 12px 36px rgba(108,92,231,.15);
 }
 
+.contact-card--nolink {
+  cursor: pointer;
+  user-select: none;
+}
+.contact-card--nolink:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(108,92,231,.15);
+}
+.contact-card--nolink.copied .contact-val::after {
+  content: ' · copied!';
+  color: var(--accent);
+  font-weight: 600;
+}
+
 .contact-icon {
   width: 42px; height: 42px;
   border-radius: 10px;

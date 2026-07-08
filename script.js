@@ -13,6 +13,23 @@ window.addEventListener('scroll', () => {
 backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
 // ══════════════════════════════════════════
+//  WECHAT CARD — click to copy ID
+// ══════════════════════════════════════════
+const wechatCard = document.getElementById('wechatCard');
+if (wechatCard) {
+  wechatCard.addEventListener('click', async () => {
+    const id = wechatCard.querySelector('.contact-val').textContent.trim();
+    try {
+      await navigator.clipboard.writeText(id);
+    } catch (e) {
+      /* clipboard unavailable, ignore */
+    }
+    wechatCard.classList.add('copied');
+    setTimeout(() => wechatCard.classList.remove('copied'), 1600);
+  });
+}
+
+// ══════════════════════════════════════════
 //  BURGER MENU
 // ══════════════════════════════════════════
 const burger     = document.getElementById('burger');
